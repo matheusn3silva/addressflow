@@ -1,4 +1,4 @@
-package com.manasi.validcep.model;
+package com.manasi.addressflow.model;
 
 import java.util.ArrayList;
 import java.util.List;

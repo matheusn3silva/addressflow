@@ -1,4 +1,4 @@
-package com.manasi.validcep.repository;
+package com.manasi.addressflow.repository;
 
 import static org.junit.jupiter.api.Assertions.*;
 
@@ -9,8 +9,9 @@ import org.springframework.boot.jdbc.test.autoconfigure.AutoConfigureTestDatabas
 import org.springframework.dao.DataIntegrityViolationException;
 import org.springframework.test.context.ActiveProfiles;
 
-import com.manasi.validcep.model.Address;
-import com.manasi.validcep.model.User;
+import com.manasi.addressflow.model.Address;
+import com.manasi.addressflow.model.User;
+import com.manasi.addressflow.repository.UserRepository;
 
 import jakarta.persistence.EntityManager;
 import org.hibernate.exception.ConstraintViolationException;

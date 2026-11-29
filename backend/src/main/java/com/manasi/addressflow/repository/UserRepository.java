@@ -1,8 +1,8 @@
-package com.manasi.validcep.repository;
+package com.manasi.addressflow.repository;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 
-import com.manasi.validcep.model.User;
+import com.manasi.addressflow.model.User;
 
 
 public interface UserRepository extends JpaRepository<User, Long> {

@@ -1,13 +1,13 @@
-package com.manasi.validcep;
+package com.manasi.addressflow;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class ValidcepApplication {
+public class AddressFlowApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(ValidcepApplication.class, args);
+		SpringApplication.run(AddressFlowApplication.class, args);
 	}
 
 }
