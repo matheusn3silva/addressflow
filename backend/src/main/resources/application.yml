@@ -1,6 +1,6 @@
 spring:
     application:
-        name: validcep
+        name: addressflow
     profiles:
         default: dev
     flyway:

@@ -1,10 +1,10 @@
-package com.manasi.validcep;
+package com.manasi.addressflow;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class ValidcepApplicationTests {
+class AddressFlowApplicationTests {
 
 	@Test
 	void contextLoads() {

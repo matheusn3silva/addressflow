@@ -1,4 +1,4 @@
-package com.manasi.validcep.model;
+package com.manasi.addressflow.model;
 
 import jakarta.persistence.*;
 import lombok.*;
